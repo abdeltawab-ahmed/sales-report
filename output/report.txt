@@ -1,0 +1,34 @@
+========================================
+      SALES SUMMARY REVENUE REPORT      
+========================================
+Rows read: 15
+Valid rows: 9
+Rejected rows: 6
+Paid transactions: 6
+Paid revenue (EGP): 11921.50
+Average paid order value (EGP): 1986.92
+Largest paid order: T009 (EGP 6401.00)
+Top customer by paid revenue: Ahmed (EGP 6401.00)
+Distinct customers among valid rows: 7
+
+--- Valid Rows by Status ---
+  cancelled: 1
+  paid: 6
+  pending: 1
+  refunded: 1
+
+--- Paid Revenue by City ---
+  Alexandria: EGP 3200.50
+  Cairo: EGP 1200.00
+  Giza: EGP 7521.00
+
+--- Paid Revenue by Month ---
+  2024-03: EGP 10721.50
+  2024-04: EGP 1200.00
+
+--- Paid Revenue by Product ---
+  Headset: EGP 300.00
+  Keyboard: EGP 1800.00
+  Monitor: EGP 9601.50
+  Mouse: EGP 220.00
+========================================
